@@ -140,8 +140,10 @@ I believe in moving beyond traditional testing by building intelligent, scalable
 
 ## 🤝 Let's Connect
 
-- **GitHub:** [GitHub Profile](https://github.com/)
-- **LinkedIn:** [LinkedIn Profile]([www.linkedin.com/in/shringesh-maurya-6a6b85179/])
+- 💼 **LinkedIn:** [Shringesh Maurya](https://www.linkedin.com/in/shringesh-maurya-6a6b85179/)
+- 💻 **GitHub:** [smaurya08](https://github.com/smaurya08)
+
+
 
 ---
 
